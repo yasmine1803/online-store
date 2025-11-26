@@ -1,0 +1,113 @@
+/* fixing navigation bar */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 999;
+    background-color: rgb(20, 19, 19);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: large;   
+    height: 100px;
+}
+#left{
+    width: 35%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+}
+#left img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-bottom: 17px;
+}
+h2{
+    display: flex;
+    align-self: flex-end;
+}
+h2 a{
+    text-decoration: none;
+    color: bisque;
+    height: 50px;
+}
+#banner{
+    display: flex;
+    justify-content: space-between;
+}
+nav{
+    margin-bottom: 20px;
+    align-self: flex-end;
+}
+nav a{
+    width: 150px;
+    text-align: center;
+    color: rgb(230, 207, 177);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.2s ease color;
+    font-size:  small;
+}
+nav a:hover{
+    color: rgb(115, 109, 101);
+    text-decoration: underline;
+}
+/* hero section  */
+#home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:700px ;
+    background-image: url("bg.jpeg");
+    background-size: cover;
+}
+#home button{
+    display: flex;
+    width: 75px;
+    background-color: rgb(151, 114, 14);
+    justify-self: center;
+}
+#home h1{
+    color: bisque;
+}
+#home a{
+    display: flex;
+    width: 100%;
+    text-decoration: none;
+    align-self: center;
+}
+/* product section */
+#product{
+    margin-top: 60px;
+    margin-left: 50px ;
+    margin-right:50px ;
+    padding-bottom: 50px;
+    border-radius: 800px;
+    background-color: bisque;
+}
+#product img:hover{
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+#product a{
+    color: black;
+    text-decoration: none;
+}
+#product a:hover{
+    font-weight:bold ;
+}
+/* contact form section */
+#sign{
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* copyright and icons */
+footer{
+    display: flex;
+    justify-content: center;
+}
